@@ -1,0 +1,14 @@
+# Dependabot reads this file from the default branch only; the updates are for
+# the documentation on the docs branch.
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: /
+    target-branch: docs
+    schedule:
+      interval: monthly
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: docs
+    schedule:
+      interval: monthly

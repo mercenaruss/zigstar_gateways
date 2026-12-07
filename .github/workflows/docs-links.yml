@@ -1,0 +1,44 @@
+name: Documentation link check
+
+# Lives on the default branch because GitHub only runs scheduled workflows from
+# there. It checks the site built from the docs branch.
+
+on:
+  schedule:
+    - cron: '0 6 * * 1' # every Monday
+  workflow_dispatch:
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: docs
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python3 -m pip install -r requirements.txt
+      - run: zensical build --clean
+      - name: Check links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress --max-retries 2 --timeout 20
+            --accept 200,206,403,429
+            --exclude 'zigstargw\.local' --exclude 'localhost' --exclude '127\.0\.0\.1'
+            --root-dir "${{ github.workspace }}/site"
+            './site/**/*.html'
+          fail: false
+      - name: Open issue on broken links
+        if: steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v6
+        with:
+          title: Broken links found in the documentation
+          content-filepath: ./lychee/out.md
