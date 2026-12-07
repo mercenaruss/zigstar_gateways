@@ -18,16 +18,16 @@ hide:
 <div class="swiper stick">
       <div class="swiper-wrapper">
         <div class="swiper-slide">
-          <img src="../../assets/images/zigbee-lilyzig/Photo 1.webp" alt="LilyZig PoE gateway board with Ethernet port and Zigbee module" width="1200" height="800" loading="lazy">
+          <img src="/assets/images/zigbee-lilyzig/Photo 1.webp" alt="LilyZig PoE gateway board with Ethernet port and Zigbee module" width="1200" height="800" loading="lazy">
         </div>
         <div class="swiper-slide">
-          <img src="../../assets/images/zigbee-lilyzig/Photo 2.webp" alt="LilyZig PoE board next to its open 3D-printed case" width="1200" height="800" loading="lazy">
+          <img src="/assets/images/zigbee-lilyzig/Photo 2.webp" alt="LilyZig PoE board next to its open 3D-printed case" width="1200" height="800" loading="lazy">
         </div>
 		<div class="swiper-slide">
-          <img src="../../assets/images/zigbee-lilyzig/Photo 3.webp" alt="LilyZig PoE in a dark 3D-printed case with a sliding cover" width="1200" height="800" loading="lazy">
+          <img src="/assets/images/zigbee-lilyzig/Photo 3.webp" alt="LilyZig PoE in a dark 3D-printed case with a sliding cover" width="1200" height="800" loading="lazy">
         </div>
 		<div class="swiper-slide">
-          <img src="../../assets/images/zigbee-lilyzig/Photo 4.webp" alt="LilyZig PoE in a dark case with the ZigStar logo and an antenna" width="1200" height="800" loading="lazy">
+          <img src="/assets/images/zigbee-lilyzig/Photo 4.webp" alt="LilyZig PoE in a dark case with the ZigStar logo and an antenna" width="1200" height="800" loading="lazy">
         </div>
       </div>
 	  <div class="swiper-pagination"></div>

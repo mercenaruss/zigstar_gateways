@@ -15,7 +15,7 @@ Like many of you, I am always looking for ways to improve my home, and ZigStar i
 
 You can help the project grow by sponsoring tools, PCBs and coffee.  
 
-[<img src="../assets/images/paypal-button.svg" width="150"/>](https://paypal.me/mercenaruss)
+[<img src="/assets/images/paypal-button.svg" width="150"/>](https://paypal.me/mercenaruss)
 
 ## Support and contact
 

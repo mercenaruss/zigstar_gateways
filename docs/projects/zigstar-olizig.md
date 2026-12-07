@@ -18,16 +18,16 @@ hide:
 <div class="swiper stick">
       <div class="swiper-wrapper">
         <div class="swiper-slide">
-          <img src="../../assets/images/zigbee-olizig/Olimex POE - 4.webp" alt="Olizig PoE board layout with labelled USB-C, power switch, temperature sensor and RP-SMA antenna connector" width="966" height="697" loading="lazy">
+          <img src="/assets/images/zigbee-olizig/Olimex POE - 4.webp" alt="Olizig PoE board layout with labelled USB-C, power switch, temperature sensor and RP-SMA antenna connector" width="966" height="697" loading="lazy">
         </div>
     <div class="swiper-slide">
-          <img src="../../assets/images/zigbee-olizig/Olimex POE - 1.webp" alt="Olizig PoE board stack, side view" width="900" height="600" loading="lazy">
+          <img src="/assets/images/zigbee-olizig/Olimex POE - 1.webp" alt="Olizig PoE board stack, side view" width="900" height="600" loading="lazy">
         </div>
 		<div class="swiper-slide">
-          <img src="../../assets/images/zigbee-olizig/Olimex POE - 2.webp" alt="Olizig PoE board with Ethernet port, angled view" width="943" height="664" loading="lazy">
+          <img src="/assets/images/zigbee-olizig/Olimex POE - 2.webp" alt="Olizig PoE board with Ethernet port, angled view" width="943" height="664" loading="lazy">
         </div>
     <div class="swiper-slide">
-          <img src="../../assets/images/zigbee-olizig/Olimex POE - 3.webp" alt="Olizig PoE board with Zigbee module, top view" width="966" height="697" loading="lazy">
+          <img src="/assets/images/zigbee-olizig/Olimex POE - 3.webp" alt="Olizig PoE board with Zigbee module, top view" width="966" height="697" loading="lazy">
         </div>
       </div>
 	  <div class="swiper-pagination"></div>
