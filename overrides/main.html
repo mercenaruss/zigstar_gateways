@@ -1,0 +1,51 @@
+{#-
+  This file was automatically generated - do not edit
+-#}
+{% extends "base.html" %}
+{% block scripts %}
+  {#- Google Analytics is injected by the theme (extra.analytics) and only after consent. -#}
+  {{ super() }}
+  {#- FreeScout help desk / chat widget (own server, always on so visitors can always reach support). -#}
+  <script>
+    window.FreeScoutW = { s: { color: "#00bdd6", position: "br", locale: "en", require: ["name", "email"], id: 2318161686 } }
+    ;(function (d, e, s) {
+      if (d.getElementById("freescout-w")) return
+      var a = d.createElement(e), m = d.getElementsByTagName(e)[0]
+      a.async = 1
+      a.id = "freescout-w"
+      a.src = s
+      m.parentNode.insertBefore(a, m)
+    })(document, "script", "https://help.zig-star.com/modules/chat/js/widget.js?v=3019")
+  </script>
+  {#- ESP Web Tools is only needed on the web installer page. -#}
+  {% if page and page.url == "install/" %}
+    <script type="module" src="https://unpkg.com/esp-web-tools@9/dist/web/install-button.js?module"></script>
+  {% endif %}
+{% endblock %}
+{% block extrahead %}
+  {#- Link previews (Telegram, Discord, social networks, search) -#}
+  {% set page_title = (page.meta.title if page.meta and page.meta.title else page.title) if page else none %}
+  {% if not page or not page_title or page.url in ["", "/", "./"] %}
+    {% set og_title = config.site_name ~ " - Zigbee gateways and coordinators" %}
+  {% elif config.site_name in page_title %}
+    {% set og_title = page_title %}
+  {% else %}
+    {% set og_title = page_title ~ " - " ~ config.site_name %}
+  {% endif %}
+  {% set og_desc = page.meta.description if page and page.meta and page.meta.description else config.site_description %}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ og_title | e }}">
+  <meta property="og:description" content="{{ og_desc | e }}">
+  {% if page and page.canonical_url %}<meta property="og:url" content="{{ page.canonical_url }}">{% endif %}
+  <meta property="og:image" content="{{ config.site_url }}/assets/images/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ og_title | e }}">
+  <meta name="twitter:description" content="{{ og_desc | e }}">
+  <meta name="twitter:image" content="{{ config.site_url }}/assets/images/share.png">
+{% endblock %}
+{% block announce %}
+  For all products available go on <a href="https://www.elecrow.com/store/ZigStar" target="_blank" rel="noopener">Elecrow</a>.
+{% endblock %}

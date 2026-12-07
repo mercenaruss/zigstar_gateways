@@ -1,0 +1,13 @@
+# Fallback: classic MkDocs + Material for MkDocs build (mkdocs build)
+mkdocs-material>=9.8.2,<10
+pillow
+cairosvg
+neoteroi-mkdocs>=1.2
+mkdocs-git-revision-date-localized-plugin>=1.7.0
+mkdocs-git-committers-plugin-2>=2.5
+mkdocs-git-authors-plugin>=0.10
+mkdocs-rss-plugin>=1.19
+mkdocs-embed-external-markdown>=3.0.2
+mkdocs-minify-plugin>=0.8
+mkdocs-glightbox>=0.5
+mkdocs-section-index>=0.3.12

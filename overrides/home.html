@@ -1,0 +1,111 @@
+{#-
+  This file was automatically generated - do not edit
+-#}
+{% extends "main.html" %}
+{% block tabs %}
+  {{ super() }}
+  <style>.md-header{position:initial}.md-main__inner{margin:20}.md-content{display:none}@media screen and (min-width:60em){.md-sidebar--secondary{display:none}}@media screen and (min-width:76.25em){.md-sidebar--primary{display:none}}</style>
+  <section class="mdx-container">
+    <div class="md-grid md-typeset">
+      <div class="mdx-hero">
+        <div class="mdx-hero__image">
+          <img src="../../assets/images/zigstar.png" alt="" draggable="false">
+        </div>
+        <div class="mdx-hero__content">
+          <h1>Zigbee gateways and coordinators</h1>
+          <p>{{ config.site_description }}</p>
+          <a href="{{ 'radio-docs/quick-start/' | url }}" title="Quick Start" class="md-button md-button--primary">
+            Quick start
+          </a>
+          <a href="{{ config.repo_url }}" title="{{ lang.t('source.link.title') }}" class="md-button">
+            Go to GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="home-section md-typeset">
+    <div class="md-grid">
+      <h2>Start here</h2>
+      <div class="home-grid home-grid--3">
+        <a class="home-card" href="{{ 'radio-docs/quick-start/' | url }}">
+          <span class="home-card__kicker">1</span>
+          <h3>Set up your device</h3>
+          <p>Plug in, pick the right firmware and connect to Zigbee2MQTT or ZHA in five steps.</p>
+          <span class="home-card__link">Quick Start &rarr;</span>
+        </a>
+        <a class="home-card" href="{{ 'install/' | url }}">
+          <span class="home-card__kicker">2</span>
+          <h3>Flash firmware</h3>
+          <p>Use the web installer for ESP32 gateways, or the ZigStar Multi Tool for the Zigbee radio.</p>
+          <span class="home-card__link">Web Installer &rarr;</span>
+        </a>
+        <a class="home-card" href="{{ 'support/' | url }}">
+          <span class="home-card__kicker">3</span>
+          <h3>Get help</h3>
+          <p>Troubleshooting, support tickets, chat, Telegram and Discord.</p>
+          <span class="home-card__link">Support &rarr;</span>
+        </a>
+      </div>
+
+      <h2>Choose your device</h2>
+      <div class="home-grid home-grid--4">
+        <a class="home-card home-card--device" href="{{ 'projects/zigbee-gw-lan/' | url }}">
+          <span class="home-card__image"><img src="{{ 'assets/images/thumbs/lan-gateway.webp' | url }}" alt="ZigStar LAN Gateway" width="432" height="288" loading="lazy"></span>
+          <h3>LAN Gateway</h3>
+          <p>LAN or USB mode</p>
+        </a>
+        <a class="home-card home-card--device" href="{{ 'projects/zigbee-stick-v4/' | url }}">
+          <span class="home-card__image"><img src="{{ 'assets/images/thumbs/stick-v4-pro.webp' | url }}" alt="ZigStar Stick v4 Pro" width="288" height="288" loading="lazy"></span>
+          <h3>Stick v4 Pro</h3>
+          <p>Zigbee USB stick</p>
+        </a>
+        <a class="home-card home-card--device" href="{{ 'projects/zigbee-zigihat/' | url }}">
+          <span class="home-card__image"><img src="{{ 'assets/images/thumbs/zigihat.webp' | url }}" alt="ZigiHAT PoE" width="432" height="288" loading="lazy"></span>
+          <h3>ZigiHAT PoE</h3>
+          <p>Raspberry Pi HAT</p>
+        </a>
+        <a class="home-card home-card--device" href="{{ 'projects/zigbee-shield/' | url }}">
+          <span class="home-card__image"><img src="{{ 'assets/images/thumbs/rpi-shield.webp' | url }}" alt="ZigStar RPI Shield" width="580" height="233" loading="lazy"></span>
+          <h3>RPI Shield</h3>
+          <p>Internal Raspberry Pi shield</p>
+        </a>
+      </div>
+      <p class="home-more"><a href="{{ 'projects/' | url }}">Compare all devices &rarr;</a></p>
+
+      <div class="home-feature">
+        <img src="{{ 'assets/images/thumbs/uzg-01.webp' | url }}" alt="UZG-01 Universal Zigbee Gateway" width="420" height="392" loading="lazy">
+        <div>
+          <span class="home-feature__badge">New</span>
+          <h2>UZG-01 - Universal Zigbee Gateway</h2>
+          <p>The new generation of ZigStar gateways. It replaces the retired Olizig and LilyZig.</p>
+          <a class="md-button md-button--primary" href="https://uzg.zig-star.com" target="_blank" rel="noopener">Visit uzg.zig-star.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}
+{% block content %}{% endblock %}
+{% block footer %}
+
+<footer class="md-footer">
+  <!-- Further information -->
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      {% include "partials/copyright.html" %}
+      <nav class="md-footer-links" aria-label="Legal and contact">
+        <a href="{{ 'about/' | url }}">Contact</a>
+        <a href="{{ 'privacy/' | url }}">Privacy</a>
+        <a href="{{ 'terms/' | url }}">Sale Terms</a>
+        <a href="{{ 'return-policy/' | url }}">Return Policy</a>
+        <a href="{{ 'cancellation-policy/' | url }}">Cancellation Policy</a>
+      </nav>
+      <!-- Social links -->
+      {% if config.extra.social %}
+        {% include "partials/social.html" %}
+      {% endif %}
+    </div>
+  </div>
+</footer>
+
+{% endblock %}

@@ -1,0 +1,3 @@
+[build]
+    command = "pip install -r requirements.txt && zensical build"
+    publish = "site"

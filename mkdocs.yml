@@ -1,0 +1,261 @@
+site_name: ZigStar
+site_author: ZigStar
+site_url: https://zig-star.com
+site_description: Open-source Zigbee coordinators and gateways for Zigbee2MQTT and ZHA - hardware, firmware, flashing guides and support.
+repo_url: https://github.com/mercenaruss/zigstar_gateways
+repo_name: ZigStar Gateways
+copyright: >
+  Copyright &copy; 2019-2026 ZigStar –
+  <a href="#__consent">Change cookie settings</a>
+theme:
+  name: material
+  custom_dir: overrides
+  static_templates:
+    - 404.html
+  language: en
+  features:
+    ##Setting up navigation
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.prune
+    - navigation.indexes
+    - toc.follow
+    - toc.integrate
+    - navigation.top
+    ##Search
+    - search.suggest
+    - search.highlight
+    - search.share
+    ##Setting up the header
+    - header.autohide
+    - announce.dismiss
+    ##Navigation footer
+#    - navigation.footer
+    ##Content tabs
+    - content.tabs.link
+    - content.code.select
+    - content.code.copy
+    - content.code.annotate
+    - content.tooltips
+  font: false # Roboto is self-hosted: assets/stylesheets/fonts.css
+  favicon: ./assets/images/favicon.png
+  logo: ./assets/images/logo-white.png
+  icon:
+    logo: logo
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: cyan
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: cyan
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+# Extensions
+markdown_extensions:
+  #General
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  #Admonitions
+  - admonition
+  - pymdownx.details
+  #Annotations/Buttons
+  - attr_list
+  - md_in_html
+  - def_list
+  #Footnotes
+  - footnotes
+  #Data tables
+  - tables
+  - abbr
+  #Code Blocks
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  #Content Tabs
+  - pymdownx.tabbed:
+      alternate_style: true 
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  #Formatting
+  - pymdownx.critic
+  - pymdownx.caret
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.tilde
+  #Emoji
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  #Lists
+  - pymdownx.tasklist:
+      custom_checkbox: true
+      clickable_checkbox: true
+  #Table of Contents
+  - toc:
+      permalink: true
+  #BetterEm
+  - pymdownx.betterem:
+      smart_enable: all
+  #SmartSymbols
+  - pymdownx.smartsymbols
+  - neoteroi.cards
+  - neoteroi.timeline
+
+# Plugins
+plugins:
+  - tags
+  - meta
+#  - blog:
+#      blog_dir: blog/
+#      post_date_format: medium
+#      post_url_format: "{slug}"
+#      categories_url_format: "{slug}"
+#      enabled: true
+#      archive: true
+#      categories: true
+#      pagination: true
+#      pagination_per_page: 5
+#      pagination_url_format: "{page}"
+  - rss:
+      match_path: blog/posts/.* 
+      date_from_meta:
+        as_creation: date
+      categories:
+        - categories
+        - tags 
+#  - social:
+#      cards: true
+#      cards_dir: assets/images/social
+  - offline:
+      enabled: false
+  - search:
+      separator: '[\s\-,:!=\[\]()"/]+|(?!\b)(?=[A-Z][a-z])|\.(?!\d)|&[lg]t;'
+  - git-revision-date-localized:
+      enable_creation_date: true
+      type: timeago
+  - minify:
+      minify_html: true
+#  - optimize
+  - privacy:
+      links: true
+      links_attr_map:
+        target: _blank
+      links_noopener: true
+      assets_exclude: 
+        - giscus.app/*
+        - googletagmanager.com/*
+        - google.com/*
+        - youtube-nocookie.com/*
+        - unpkg.com/esp-web-tools@9/dist/web/*
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/mercenaruss
+    - icon: fontawesome/solid/paper-plane
+      link: https://t.me/zig_starting
+    - icon: fontawesome/brands/twitter
+      link: https://twitter.com/zig_star4u
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/zPMT3GvvdC
+  analytics:
+    provider: google
+    property: G-5TVRPYSEW8
+    feedback:
+      title: Was this page helpful?
+      ratings:
+        - icon: material/emoticon-happy-outline
+          name: This page was helpful
+          data: 1
+          note: >-
+            Thanks for your feedback!
+        - icon: material/emoticon-sad-outline
+          name: This page could be improved
+          data: 0
+          note: >- 
+            Thanks for your feedback! Help us improve this page by
+            sending an email to support@zig-star.com
+  consent:
+    title: Cookie consent
+    cookies:
+      analytics: Google Analytics
+    actions: 
+      - accept
+      - reject
+      - manage
+    description: > 
+      We use cookies to recognize your repeated visits and preferences, as well
+      as to measure the effectiveness of our documentation and whether users
+      find what they're searching for. With your consent, you're helping us to
+      make our documentation better. Check our
+      <a href="/privacy/">privacy policy</a>.
+
+extra_javascript:
+    - assets/vendor/swiper-bundle.min.js
+    - assets/vendor/tablesort.min.js
+    - assets/javascripts/tables.js
+    - assets/javascripts/swiper.js
+    - assets/javascripts/video.js
+    
+extra_css:
+    - assets/vendor/swiper-bundle.min.css
+    - assets/stylesheets/fonts.css
+    - assets/stylesheets/zigstar.css
+    - assets/stylesheets/installer.css
+    - assets/stylesheets/404.css
+    - assets/stylesheets/neoteroi-cards.css
+    - assets/stylesheets/neoteroi-timeline.css
+
+# Page tree
+nav:
+    - Home: index.md
+    - Projects:
+        - projects/index.md
+        - LAN Gateway: projects/zigbee-gw-lan.md
+        - Stick v4 Pro: projects/zigbee-stick-v4.md
+        - ZigiHAT PoE: projects/zigbee-zigihat.md
+        - RPI Shield: projects/zigbee-shield.md
+        - Retired:
+            - Olizig PoE: projects/zigstar-olizig.md
+            - LilyZig PoE: projects/zigstar-lilyzig.md
+    - Guides:
+        - Quick Start: radio-docs/quick-start.md
+        - Which firmware?: radio-docs/firmware-selector.md
+        - Flash the Zigbee radio:
+            - ZigStar Multi Tool: radio-docs/zigstar-multi-tool.md
+            - Flashing with cc2538-bsl: radio-docs/flash-cc-bsl.md
+            - Flashing with Smart RF: radio-docs/flash-ti-flash-prog.md
+        - Flash the gateway (ESP32):
+            - ZigStar Firmware: radio-docs/flash-zigstargw.md
+            - ESPHome Firmware: radio-docs/esp-home.md
+        - Connect to Z2M / ZHA: radio-docs/z2m-zha.md
+        - Troubleshooting: radio-docs/troubleshooting.md
+    - Web Installer: install.md
+    - Support: support.md
+    - About:
+        - about.md
+        - Legal:
+            - privacy.md
+            - terms.md
+            - return-policy.md
+            - cancellation-policy.md

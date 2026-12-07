@@ -1,0 +1,5 @@
+# Zensical builds the site (reads mkdocs.yml). Plugins such as tags, rss, search,
+# privacy, minify and git-revision-date-localized are built in.
+zensical>=0.1.2
+# Markdown extensions used by the cards / timeline syntax
+neoteroi-mkdocs>=1.2

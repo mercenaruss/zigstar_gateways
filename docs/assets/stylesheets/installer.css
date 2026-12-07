@@ -1,0 +1,61 @@
+.button-connect {
+    --esp-tools-button-color:  #006d82;
+}
+
+.button {
+  background-color: #006d82;
+  border: none;
+  border-radius: 15px;
+  color: white;
+  padding: 16px 16px;
+  text-align: center;
+  font-size: 16px;
+  margin: 4px 2px;
+  transition: 0.3s;
+  display: inline-block;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover, .button:focus-visible {background-color: #005565}
+
+.responstable {
+  margin: 1em 0;
+  width: 100%;
+  overflow: hidden;
+  background: #FFF;
+  color: #006d82;
+  border-radius: 50px;
+  border: 1px solid #006d82;
+}
+.responstable th {
+  display: none;
+  border: 1px solid #FFF;
+  background-color: #006d82;
+  color: #FFF;
+  padding: 1em;
+}
+.responstable td {
+  display: block;
+  word-wrap: break-word;
+  max-width: 7em;
+}
+@media (min-width: 480px) {
+  .responstable td {
+    border: 1px solid #D9E4E6;
+  }
+}
+.responstable th, .responstable td {
+  text-align: center;
+  margin: .5em 1em;
+  vertical-align: middle;
+}
+@media (min-width: 480px) {
+  .responstable th, .responstable td {
+    display: table-cell;
+    padding: 1em;
+  }
+}
+
+/* Links styled as buttons keep white text (theme link colour must not win) */
+.md-typeset a.button, .md-typeset a.button:hover { color: #fff; text-decoration: none; }
