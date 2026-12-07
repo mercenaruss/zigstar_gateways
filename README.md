@@ -32,7 +32,7 @@ ZigStar Zigbee Gateways have next features:
 ## Development
 
 For all documentation,description and instructions visit: [ZIG-STAR.COM](https://zig-star.com)<br>
-In case you want to help us improve documentation please check documentation subfolder.
+In case you want to help us improve documentation, its source is on the [docs branch](https://github.com/mercenaruss/zigstar_gateways/tree/docs): open documentation pull requests against that branch.
 
 ## Contact
 
