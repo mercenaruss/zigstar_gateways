@@ -1,0 +1,6 @@
+Third-party files hosted on this site
+
+Roboto, Roboto Mono (fonts/) - Apache License 2.0 - https://fonts.google.com/specimen/Roboto
+  Distributed via Fontsource: https://fontsource.org/fonts/roboto
+Swiper 11.2.10 (vendor/swiper-bundle.*) - MIT License - https://swiperjs.com
+Tablesort 5.3.0 (vendor/tablesort.min.js) - MIT License - https://github.com/tristen/tablesort
