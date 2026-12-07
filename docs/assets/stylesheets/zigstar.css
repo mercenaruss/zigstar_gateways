@@ -171,3 +171,31 @@
 
 /* Slider dots: large enough touch targets (WCAG 2.5.8) */
 .swiper-pagination-bullet { width: 12px; height: 12px; margin: 0 6px !important; }
+
+/* Product slider: present the photos as a card (white photo backgrounds look harsh on dark pages) */
+.swiper {
+    width: 100%;
+    max-width: 36rem;
+    height: auto;
+    margin: 0 auto 1.4rem;
+    border-radius: .7rem;
+    overflow: hidden;
+    border: .05rem solid var(--md-default-fg-color--lightest);
+    box-shadow: 0 .4rem 1.2rem rgba(0, 0, 0, .22);
+}
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: 24rem;
+    object-fit: contain;
+}
+[data-md-color-scheme="slate"] .swiper {
+    border-color: rgba(255, 255, 255, .14);
+    box-shadow: 0 .4rem 1.4rem rgba(0, 0, 0, .55);
+}
+
+/* Dark mode: primary buttons use dark text on cyan (white on cyan is only 2.3:1) */
+[data-md-color-scheme="slate"] .md-content .md-button--primary,
+[data-md-color-scheme="slate"] .md-consent .md-button--primary { color: #0b0c0f; }
