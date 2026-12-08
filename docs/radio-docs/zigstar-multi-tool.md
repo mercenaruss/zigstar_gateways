@@ -35,12 +35,12 @@ You can get started without installing Python or any modules - just download and
 <td width="50%">
 
 <b>Windows</b>
-<img src="../../assets/images/radio-docs/multitool/multitool-app-win.png" alt="ZigStar Multi Tool on Windows" loading="lazy">
+<img src="/assets/images/radio-docs/multitool/multitool-app-win.png" alt="ZigStar Multi Tool on Windows" loading="lazy">
 </td>
 <td width="50%">
 
 <b>macOS</b>
-<img src="../../assets/images/radio-docs/multitool/multitool-app-osx.png" alt="ZigStar Multi Tool on macOS" loading="lazy">
+<img src="/assets/images/radio-docs/multitool/multitool-app-osx.png" alt="ZigStar Multi Tool on macOS" loading="lazy">
 </td>
 </tr>
 </table>

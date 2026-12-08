@@ -38,13 +38,13 @@ Start the NodeMCU PyFlasher tool you downloaded, then select the identified seri
 <div class="swiper stick">
       <div class="swiper-wrapper">
 		<div class="swiper-slide">
-          <img src="../../assets/images/radio-docs/flash-esp32/NodeMCU-Step1.png" alt="NodeMCU-Step1">
+          <img src="/assets/images/radio-docs/flash-esp32/NodeMCU-Step1.png" alt="NodeMCU-Step1">
         </div>
         <div class="swiper-slide">
-          <img src="../../assets/images/radio-docs/flash-esp32/NodeMCU-Step2.png" alt="NodeMCU-Step2">
+          <img src="/assets/images/radio-docs/flash-esp32/NodeMCU-Step2.png" alt="NodeMCU-Step2">
         </div>
         <div class="swiper-slide">
-          <img src="../../assets/images/radio-docs/flash-esp32/NodeMCU-Step3.png" alt="NodeMCU-Step3">
+          <img src="/assets/images/radio-docs/flash-esp32/NodeMCU-Step3.png" alt="NodeMCU-Step3">
         </div>
       </div>
 	  <div class="swiper-pagination"></div>
@@ -78,13 +78,13 @@ To update your existing firmware[^2] just go to your browser and access your dev
 <div class="swiper stick">
       <div class="swiper-wrapper">
 		<div class="swiper-slide">
-          <img src="../../assets/images/radio-docs/flash-esp32/Update-firmware-1.png" alt="Access update page">
+          <img src="/assets/images/radio-docs/flash-esp32/Update-firmware-1.png" alt="Access update page">
         </div>
         <div class="swiper-slide">
-          <img src="../../assets/images/radio-docs/flash-esp32/Update-firmware-2.png" alt="Download firmware from GitHub">
+          <img src="/assets/images/radio-docs/flash-esp32/Update-firmware-2.png" alt="Download firmware from GitHub">
         </div>
 		<div class="swiper-slide">
-          <img src="../../assets/images/radio-docs/flash-esp32/Update-firmware-3.png" alt="Update ZigStar firmware">
+          <img src="/assets/images/radio-docs/flash-esp32/Update-firmware-3.png" alt="Update ZigStar firmware">
         </div>
       </div>
 	  <div class="swiper-pagination"></div>

@@ -18,13 +18,13 @@ hide:
 <div class="swiper stick">
       <div class="swiper-wrapper">
         <div class="swiper-slide">
-          <img src="../../assets/images/zigbee-gw-lan/ZSL - Main.webp" alt="ZigStar LAN Gateway board with USB, LAN, Z2M and ZHA icons and a +20 dBm amplifier" width="653" height="435" loading="lazy">
+          <img src="/assets/images/zigbee-gw-lan/ZSL - Main.webp" alt="ZigStar LAN Gateway board with USB, LAN, Z2M and ZHA icons and a +20 dBm amplifier" width="653" height="435" loading="lazy">
         </div>
     <div class="swiper-slide">
-          <img src="../../assets/images/zigbee-gw-lan/ZSL - 3DCase.webp" alt="ZigStar LAN Gateway in an optional 3D-printed case with an antenna (case not included)" width="1200" height="799" loading="lazy">
+          <img src="/assets/images/zigbee-gw-lan/ZSL - 3DCase.webp" alt="ZigStar LAN Gateway in an optional 3D-printed case with an antenna (case not included)" width="1200" height="799" loading="lazy">
         </div>
 		<div class="swiper-slide">
-          <img src="../../assets/images/zigbee-gw-lan/ZSL - Sample.webp" alt="ZigStar LAN Gateway in its case with USB and Ethernet cables connected" width="1200" height="799" loading="lazy">
+          <img src="/assets/images/zigbee-gw-lan/ZSL - Sample.webp" alt="ZigStar LAN Gateway in its case with USB and Ethernet cables connected" width="1200" height="799" loading="lazy">
         </div>
       </div>
 	  <div class="swiper-pagination"></div>

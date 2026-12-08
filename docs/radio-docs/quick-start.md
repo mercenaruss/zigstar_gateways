@@ -42,7 +42,7 @@ There are two ways you can use your device, either as a **coordinator** or a **r
 		CC1352P2_CC2652P_other_coordinator_*.zip - E72-2G4M20S1E module
 		
 === "**Router**"
-	 If you're looking to extend the range of your network, flash your coordinator with the router firmware and plug it into a power source somewhere central in your home for stand-alone operation. Refer to the [README](https://github.com/Koenkk/Z-Stack-firmware/blob/master/router/README.md) for setup instructions.
+	 If you're looking to extend the range of your network, flash your coordinator with the router firmware and plug it into a power source somewhere central in your home for stand-alone operation. Refer to the [router firmware folder](https://github.com/Koenkk/Z-Stack-firmware/tree/master/router) for setup instructions.
 	
 	| RF-STAR RF-BM-2652P2 | Ebyte E72-2G4M20S1E
 	|----------------------|--------------------|

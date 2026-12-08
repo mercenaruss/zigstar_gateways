@@ -16,19 +16,19 @@ hide:
 <div class="swiper stick">
       <div class="swiper-wrapper">
         <div class="swiper-slide">
-          <img src="../../assets/images/zbstick-pro/1.webp" alt="ZigStar Stick v4 Pro USB Zigbee stick with antenna" width="800" height="800" loading="lazy">
+          <img src="/assets/images/zbstick-pro/1.webp" alt="ZigStar Stick v4 Pro USB Zigbee stick with antenna" width="800" height="800" loading="lazy">
         </div>
         <div class="swiper-slide">
-          <img src="../../assets/images/zbstick-pro/2.webp" alt="ZigStar Stick v4 Pro with antenna, side view" width="800" height="800" loading="lazy">
+          <img src="/assets/images/zbstick-pro/2.webp" alt="ZigStar Stick v4 Pro with antenna, side view" width="800" height="800" loading="lazy">
         </div>
         <div class="swiper-slide">
-          <img src="../../assets/images/zbstick-pro/3.webp" alt="ZigStar Stick v4 Pro, front view with SMA antenna connector" width="800" height="800" loading="lazy">
+          <img src="/assets/images/zbstick-pro/3.webp" alt="ZigStar Stick v4 Pro, front view with SMA antenna connector" width="800" height="800" loading="lazy">
         </div>
         <div class="swiper-slide">
-          <img src="../../assets/images/zbstick-pro/4.webp" alt="ZigStar Stick v4 Pro, back view with SMA antenna connector" width="800" height="800" loading="lazy">
+          <img src="/assets/images/zbstick-pro/4.webp" alt="ZigStar Stick v4 Pro, back view with SMA antenna connector" width="800" height="800" loading="lazy">
         </div>
         <div class="swiper-slide">
-          <img src="../../assets/images/zbstick-pro/5.webp" alt="ZigStar Stick v4 Pro with antenna, angled view" width="800" height="800" loading="lazy">
+          <img src="/assets/images/zbstick-pro/5.webp" alt="ZigStar Stick v4 Pro with antenna, angled view" width="800" height="800" loading="lazy">
         </div>
       </div>
 	  <div class="swiper-pagination"></div>
