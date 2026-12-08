@@ -29,10 +29,12 @@ jobs:
         id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
+          # AliExpress answers automated clients with 502, so it is not checked.
           args: >-
             --no-progress --max-retries 2 --timeout 20
             --accept 200,206,403,429
             --exclude 'zigstargw\.local' --exclude 'localhost' --exclude '127\.0\.0\.1'
+            --exclude 'aliexpress\.(com|ru)'
             --root-dir "${{ github.workspace }}/site"
             './site/**/*.html'
           fail: false
