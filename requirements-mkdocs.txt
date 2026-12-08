@@ -9,5 +9,5 @@ mkdocs-git-authors-plugin>=0.10
 mkdocs-rss-plugin>=1.19
 mkdocs-embed-external-markdown>=3.0.2
 mkdocs-minify-plugin>=0.8
-mkdocs-glightbox>=0.5
+mkdocs-glightbox>=0.5.3
 mkdocs-section-index>=0.3.12
