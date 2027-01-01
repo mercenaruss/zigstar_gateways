@@ -1,5 +1,5 @@
 # Fallback: classic MkDocs + Material for MkDocs build (mkdocs build)
-mkdocs-material>=9.8.2,<10
+mkdocs-material>=9.8.3,<10
 pillow
 cairosvg
 neoteroi-mkdocs>=1.2
